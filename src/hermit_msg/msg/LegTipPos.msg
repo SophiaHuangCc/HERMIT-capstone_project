@@ -1,0 +1,3 @@
+string name
+bool is_joint_state
+geometry_msgs/PointStamped point

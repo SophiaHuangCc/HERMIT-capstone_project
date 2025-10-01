@@ -1,0 +1,6 @@
+ik_node: 
+  ros__parameters: 
+    base_radius : 0.152
+    coxa_len  : 0.1005
+    femur_len : 0.1695
+    shin_len  : 0.2237

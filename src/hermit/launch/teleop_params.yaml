@@ -1,0 +1,17 @@
+teleop_twist_joy_node:
+  ros__parameters:
+    axis_linear:
+      x: 1  # Joystick axis for linear movement
+      y: 0
+    scale_linear:
+      x: 0.5  # Adjust linear speed
+      y: 0.5
+    scale_linear_turbo:
+      x: 1.0  # Turbo mode speed
+      y: 1.0  # Turbo mode speed
+    axis_angular:
+      yaw: 2  # Joystick axis for rotation
+    scale_angular:
+      yaw: 0.5  # Adjust rotation speed
+    enable_button: 4  # Button to enable movement
+    enable_turbo_button: 5  # Button for turbo mode
